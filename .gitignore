@@ -1,0 +1,31 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+*.swo
+.mypy_cache/
+.pytest_cache/
+.python-version
+.DS_Store
+*.log
+mlruns/
+*.sqlite
+*.db
+__MACOSX/
+
+# Virtual environment directories
+venv/
+ENV/
+env/
+
+# Streamlit specific
+.streamlit/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
